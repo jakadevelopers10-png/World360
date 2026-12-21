@@ -28,12 +28,12 @@
   },
   "presentation": {
     "style": "premium_cinematic_news",
-    "accent": "professional",
+    "tone": "professional",
     "voice_rotation": [
       "male_energetic_youthful",
       "female_confident_professional"
     ],
-    "accent": "international_english"
+    "voice_accent": "international_english"
   },
   "publishing": {
     "automatic_publishing": false,
