@@ -1,0 +1,24 @@
+
+{
+  "network": {
+    "name": "World360 Media Network",
+    "short_name": "World360",
+    "tagline": "See the world differently",
+    "default_language": "en",
+    "default_timezone": "Africa/Harare"
+  },
+  "project": {
+    "version": "1.0.0",
+    "active_edition": "global",
+    "planned_editions": [
+      "zimbabwe",
+      "ethiopia"
+    ]
+  },
+  "editorial": {
+    "require_source_url": true,
+    "require_publication_date": true,
+    "require_human_review": true,
+    "automatic_publishing": false
+  }
+}
