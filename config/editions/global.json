@@ -1,0 +1,42 @@
+
+{
+  "edition": {
+    "id": "global",
+    "name": "World360 Global",
+    "short_name": "World360",
+    "description": "Independent coverage of important stories from around the world.",
+    "language": "en",
+    "timezone": "Africa/Harare"
+  },
+  "content": {
+    "categories": [
+      "World",
+      "Politics",
+      "Technology",
+      "Sports",
+      "Business",
+      "Science",
+      "Entertainment",
+      "Africa"
+    ],
+    "posts_per_day": 3,
+    "formats": [
+      "news_graphic",
+      "short_video",
+      "news_explainer"
+    ]
+  },
+  "presentation": {
+    "style": "premium_cinematic_news",
+    "tone": "professional",
+    "voice_rotation": [
+      "male_energetic_youthful",
+      "female_confident_professional"
+    ],
+    "voice_accent": "international_english"
+  },
+  "publishing": {
+    "automatic_publishing": false,
+    "require_editorial_approval": true
+  }
+}
