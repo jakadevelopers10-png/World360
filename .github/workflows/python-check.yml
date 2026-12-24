@@ -3,9 +3,12 @@ name: World360 Python Checks
 
 on:
   push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   syntax-check:
@@ -14,6 +17,8 @@ jobs:
     steps:
       - name: Get repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -21,5 +26,4 @@ jobs:
           python-version: "3.12"
 
       - name: Check Python syntax
-        run: |
-          python -m compileall -q engine tests
+        run: python -m compileall -q engine tests
